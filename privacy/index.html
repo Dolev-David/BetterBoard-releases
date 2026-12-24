@@ -6,10 +6,13 @@
 <title>BetterBoard – Privacy Policy / מדיניות פרטיות</title>
 <style>
 body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6;color:#1c1c1e;background:#f6f6f8;margin:0;padding:24px 16px}
-main{max-width:760px;margin:0 auto}
+main{max-width:820px;margin:0 auto}
 section{background:#fff;border-radius:14px;padding:8px 24px 16px;margin-bottom:24px}
-h1{font-size:1.6em}h2{font-size:1.15em;margin-top:1.6em}a{color:#0a66d8}
+h1{font-size:1.6em}h2{font-size:1.25em;margin-top:1.8em}h3{font-size:1.05em;margin-top:1.4em}a{color:#0a66d8}
 nav{text-align:center;margin-bottom:16px}
+table{border-collapse:collapse;width:100%;margin:12px 0}
+th,td{text-align:start;vertical-align:top;padding:8px 10px;border-bottom:1px solid #8884}
+@media (max-width:600px){section{padding:8px 16px 16px}thead{display:none}tr{display:block;border-bottom:1px solid #8886;padding:8px 0}td{display:block;border:0;padding:2px 0}td:not(:first-child)::before{content:attr(data-h) ": ";opacity:.7}}
 @media (prefers-color-scheme:dark){body{background:#000;color:#eee}section{background:#1c1c1e}a{color:#5aa9ff}}
 </style>
 </head>
@@ -18,63 +21,199 @@ nav{text-align:center;margin-bottom:16px}
 <nav><a href="#he">עברית</a> · <a href="#en">English</a></nav>
 <section id="he" dir="rtl" lang="he">
 <h1>מדיניות פרטיות – BetterBoard</h1>
-<p>עודכן: 23 בדצמבר 2026</p>
-<p>BetterBoard היא מקלדת לאנדרואיד שפותחה על ידי דולב פתרונות מחשוב. מקלדת רואה את כל מה שמקלידים בה, ולכן העיקרון שלנו פשוט: <strong>מה שאתם מקלידים נשאר בטלפון שלכם.</strong> אין לנו שרתים, אין חשבון משתמש, ואנחנו לא אוספים, לא שומרים ולא מקבלים שום מידע עליכם.</p>
-<h2>מה נשמר בטלפון בלבד</h2>
+<p>עודכן: 24 בדצמבר 2026 · מתאר את גרסה 0.19 ואילך</p>
+<p>BetterBoard היא מקלדת לאנדרואיד שפותחה על ידי <strong>דולב פתרונות מחשוב</strong> ("אנחנו"). מקלדת רואה את מה שמקלידים בה, ולכן חשוב לנו להסביר בדיוק מה קורה עם המידע שלכם: מה נשמר, איפה, לכמה זמן, ומה יוצא מהטלפון.</p>
+<h2>בקצרה</h2>
 <ul>
-<li><strong>מילים שנלמדו</strong>, קיצורי טקסט וההגדרות שלכם. נשמרים באחסון הפרטי של האפליקציה ונמחקים כשמסירים אותה.</li>
-<li><strong>לוח ההעתקה</strong> של המקלדת. פריטים רגילים נמחקים אחרי שעה. קודים, מספרי כרטיסים, תעודות זהות וסיסמאות שהועתקו מוסתרים ונמחקים אחרי 2 דקות.</li>
-<li><strong>קודי אימות</strong> (SMS או התראות): נשמר רק הקוד עצמו, בזיכרון בלבד, ונמחק אחרי 5 דקות או אחרי השימוש. טקסט ההודעה לא נשמר.</li>
-<li><strong>דוח קריסה</strong>, אם האפליקציה קרסה. הוא נשאר בטלפון, ונשלח רק אם תבחרו לשתף אותו בעצמכם.</li>
-<li><strong>גיבוי</strong>: קובץ מוצפן בסיסמה שאתם בוחרים, שנשמר רק במקום שאתם בוחרים.</li>
+<li><strong>מה שאתם מקלידים לא נשלח אלינו.</strong> אין לנו שרתים לאפליקציה, אין חשבון משתמש, ואין לנו גישה למה שנשמר בטלפון שלכם.</li>
+<li><strong>אין פרסומות, אין כלי מעקב או ניתוח, ואנחנו לא מוכרים מידע.</strong></li>
+<li><strong>יש מצבים שבהם מידע יוצא מהטלפון,</strong> וכולם מפורטים כאן: הכתבה דרך שירות הדיבור, הורדת קבצים, גיבוי הענן של אנדרואיד, ומה שתבחרו לשתף בעצמכם.</li>
+<li><strong>כל הרשאה שתתבקשו לאשר היא רשות.</strong> אפשר להקליד בלי לאשר אף אחת מהן.</li>
 </ul>
-<p>בשדות סיסמה, במצב פרטי ובמסך הנעילה המקלדת לא לומדת ולא שומרת דבר.</p>
-<h2>הרשאות ולמה הן נחוצות</h2>
+<h2>1. מה נשמר בטלפון</h2>
+<p>המידע הזה נשמר באחסון הפרטי של האפליקציה, שאפליקציות אחרות לא יכולות לקרוא.</p>
+<table><thead><tr><th>מה</th><th>לשם מה</th><th>עד מתי</th></tr></thead><tbody>
+<tr><td data-h="מה"><strong>מילים שהקלדתם</strong> וכמה פעמים, כולל שמות. עד כ־8,000 מילים בכל שפה</td><td data-h="לשם מה">הצעות ותיקון אוטומטי</td><td data-h="עד מתי">עד שתמחקו אותן</td></tr>
+<tr><td data-h="מה"><strong>צירופי מילים</strong>: איזו מילה כתבתם אחרי איזו מילה</td><td data-h="לשם מה">הצעת המילה הבאה</td><td data-h="עד מתי">עד שתמחקו את נתוני האפליקציה</td></tr>
+<tr><td data-h="מה"><strong>קיצורי טקסט</strong> שיצרתם</td><td data-h="לשם מה">החלפת קיצור בטקסט המלא</td><td data-h="עד מתי">עד שתמחקו אותם</td></tr>
+<tr><td data-h="מה"><strong>הגדרות</strong>, אימוג'י אחרונים וגווני עור שבחרתם, והמועד שבו אישרתם את המדיניות</td><td data-h="לשם מה">כדי שהמקלדת תפעל כמו שבחרתם</td><td data-h="עד מתי">עד שתמחקו את נתוני האפליקציה</td></tr>
+<tr><td data-h="מה"><strong>היסטוריית לוח ההעתקה</strong> (פירוט למטה)</td><td data-h="לשם מה">הדבקה של דברים שהעתקתם</td><td data-h="עד מתי">שעה. פריט שהצמדתם נשאר עד שתסירו אותו</td></tr>
+<tr><td data-h="מה"><strong>תמונת רקע</strong>, אם בחרתם. נשמר עותק מוקטן</td><td data-h="לשם מה">עיצוב המקלדת</td><td data-h="עד מתי">עד שתסירו אותה</td></tr>
+<tr><td data-h="מה"><strong>קוד אימות</strong> שזוהה, והאפליקציה שממנה הגיע</td><td data-h="לשם מה">הצעת הקוד</td><td data-h="עד מתי">בזיכרון בלבד: 5 דקות, או עד השימוש</td></tr>
+<tr><td data-h="מה"><strong>שמות מאנשי הקשר</strong>, אם הפעלתם</td><td data-h="לשם מה">הצעת שמות</td><td data-h="עד מתי">בזיכרון בלבד, כל עוד האפשרות פעילה והמקלדת רצה</td></tr>
+<tr><td data-h="מה"><strong>דוח קריסה</strong>, אם האפליקציה קרסה</td><td data-h="לשם מה">איתור התקלה</td><td data-h="עד מתי">עד שתמחקו אותו. דוחות חדשים דוחקים ישנים</td></tr>
+</tbody></table>
+<p><strong>הטקסט בשדה שבו אתם מקלידים:</strong> כדי לתקן ולהציע מילים, המקלדת קוראת את הטקסט שליד הסמן. הקריאה נעשית בטלפון. הטקסט השלם לא נשמר ולא נשלח, אבל מילים וצירופים ממנו נלמדים כמו שמתואר בטבלה. לכן במילון עשויים להופיע גם שמות ופרטים אישיים אחרים שהקלדתם.</p>
+<p><strong>לוח ההעתקה:</strong> כל עוד BetterBoard היא המקלדת הפעילה וההיסטוריה דולקת, המקלדת שומרת טקסט שאתם מעתיקים בכל אפליקציה. היא לא שומרת תמונות וקבצים, וגם לא טקסט שהאפליקציה סימנה כרגיש. טקסט שנראה כמו סיסמה, קוד, מספר כרטיס, תעודת זהות או חשבון בנק מוסתר, נשמר בזיכרון בלבד ונמחק אחרי 2 דקות. <strong>הזיהוי הזה אוטומטי ועלול לפספס,</strong> ולכן מידע רגיש שלא זוהה יישמר כמו פריט רגיל. נשמרים עד 25 פריטים אחרונים ועד 30 מוצמדים. אם המקלדת לא פועלת כשעוברת השעה, הפריט נמחק בפעם הבאה שהיא או האפליקציה נפתחות. אפשר לכבות את ההיסטוריה בהגדרות, והכיבוי מוחק אותה, כולל פריטים מוצמדים.</p>
+<p><strong>דוח קריסה</strong> כולל את גרסת האפליקציה, גרסת אנדרואיד, יצרן ודגם הטלפון, מועד הקריסה והמקום בקוד. הוא לא כולל מה שהקלדתם.</p>
+<h2>2. מתי המקלדת לא שומרת</h2>
 <ul>
-<li><strong>מיקרופון</strong>: להכתבה, רק כשלוחצים על כפתור המיקרופון.</li>
-<li><strong>אנשי קשר</strong> (רשות): להצעת שמות בזמן הקלדה. השמות נקראים בטלפון ולא נשלחים לשום מקום, מלבד המקרה שמתואר בסעיף "הכתבה" למטה.</li>
-<li><strong>גישה להתראות</strong> (רשות): כדי למצוא קוד אימות בהתראה שהגיעה ולהציע אותו.</li>
-<li><strong>קריאת הודעת SMS בודדת</strong>: כשמגיע SMS עם קוד והמקלדת פתוחה, אפשר ללחוץ על כפתור. המערכת (Google Play Services) שואלת אם לאפשר למקלדת לקרוא את ההודעה הזו בלבד, ורק אחרי אישורכם הקוד מוצע.</li>
+<li><strong>בשדות סיסמה, במסך נעול, ובשדות שהאפליקציה ביקשה לא ללמוד מהם</strong> (כמו גלישה בסתר): לא נשמרים מילים, צירופים, אימוג'י אחרונים או העתקות.</li>
+<li><strong>במצב פרטי</strong> שהפעלתם בעצמכם (כפתור 🕶): אותו דבר, בכל אפליקציה.</li>
+<li>בשדות סיסמה המקלדת גם חסומה לצילום מסך, ובמסך נעול לא מוצגים המילים שלכם, לוח ההעתקה או קודים.</li>
 </ul>
-<h2>הכתבה</h2>
-<p>ההכתבה משתמשת בשירות זיהוי הדיבור של הטלפון (בדרך כלל של Google). הקול שלכם עובר לשירות הזה לפי תנאי השימוש ומדיניות הפרטיות שלו, ואנחנו לא מקבלים ולא שומרים אותו. אם תפעילו את "זיהוי טוב יותר של שמות בהכתבה" (כבוי כברירת מחדל), המקלדת מעבירה לשירות הזיהוי גם שמות מאנשי הקשר ומילים שלמדה, כדי שיזהה אותם נכון. האפשרות הזו לא פועלת במצב פרטי.</p>
-<p><strong>הכתבה אופליין בלבד</strong> (כבויה כברירת מחדל): כשמפעילים אותה, הדיבור מתומלל בטלפון עצמו והקול לא יוצא מהטלפון. בעברית משמש לכך מודל דיבור של ivrit.ai שמורידים מתוך ההגדרות רק אם בוחרים בכך. בשפות אחרות משמש מזהה הדיבור שמובנה בטלפון, במצב לא מקוון. אם התמלול בטלפון לא זמין לשפה, ההכתבה לא עוברת לאינטרנט, ומופיעה הודעה שהשפה לא זמינה.</p>
-<h2>חיבור לאינטרנט</h2>
-<p>המקלדת מתחברת לאינטרנט רק כדי להוריד רשימות מילים של שפות שבחרתם (מ-GitHub, הפרויקט FrequencyWords), ואת מודל הדיבור העברי להכתבה אופליין אם בחרתם להוריד אותו (מ-Hugging Face, מהפרויקט ivrit.ai). בהורדות האלה לא נשלח שום מידע עליכם.</p>
-<h2>ילדים</h2>
-<p>האפליקציה לא מיועדת לילדים מתחת לגיל 13 ולא אוספת מידע מאף אחד.</p>
-<h2>שינויים ויצירת קשר</h2>
-<p>אם המדיניות תשתנה, הגרסה המעודכנת תפורסם בעמוד הזה. לשאלות: <a href="mailto:dolevsolutions@proton.me">dolevsolutions@proton.me</a>.</p>
+<p>הזיהוי של שדה סיסמה מסתמך על מה שהאפליקציה מדווחת. אם אפליקציה לא סימנה שדה רגיש, מומלץ להפעיל את המצב הפרטי.</p>
+<h2>3. מה יוצא מהטלפון, ולמי</h2>
+<h3>הכתבה דרך שירות הדיבור</h3>
+<p>כשלוחצים על המיקרופון, הקול מועבר לשירות זיהוי הדיבור שבטלפון: של Google אם הוא מותקן, ואם לא, שירות ברירת המחדל של הטלפון (למשל של היצרן). השירות עשוי לעבד את הקול בשרתים שלו ולשמור אותו לפי המדיניות שלו ולפי ההגדרות בחשבון שלכם. <strong>אנחנו לא מקבלים את ההקלטה ולא שומרים אותה.</strong> לפני הלחיצה המקלדת רק מתחברת לשירות כדי להתחיל מהר, ולא מקליטה. ראו את <a href="https://policies.google.com/privacy">מדיניות הפרטיות של Google</a>.</p>
+<p><strong>זיהוי טוב יותר של שמות</strong> (כבוי, אלא אם תפעילו): באנדרואיד 13 ומעלה, המקלדת מעבירה לשירות הדיבור עד 150 מילים שלמדה ושמות מאנשי הקשר, כדי שיזהה אותם נכון. זה לא קורה במצב פרטי.</p>
+<p><strong>הכתבה אופליין בלבד</strong> (כבויה, אלא אם תפעילו): הדיבור מתומלל בטלפון והקול לא יוצא ממנו. אם השפה לא זמינה, ההכתבה לא עוברת לאינטרנט.</p>
+<h3>הורדות ועדכונים</h3>
+<table><thead><tr><th>מתי</th><th>לאן</th><th>מה נשלח</th></tr></thead><tbody>
+<tr><td data-h="מתי">הוספתם שפה, או ששחזרתם גיבוי עם שפה חדשה</td><td data-h="לאן">GitHub (רשימת מילים)</td><td data-h="מה נשלח">בקשה לקובץ של השפה</td></tr>
+<tr><td data-h="מתי">בחרתם להוריד הכתבה עברית אופליין</td><td data-h="לאן">Hugging Face (מודל של ivrit.ai)</td><td data-h="מה נשלח">בקשה לקובץ המודל</td></tr>
+<tr><td data-h="מתי">הכתבתם אופליין בשפה אחרת, וחבילת השפה חסרה</td><td data-h="לאן">שירות הדיבור של הטלפון</td><td data-h="מה נשלח">בקשה להורדת השפה</td></tr>
+<tr><td data-h="מתי"><strong>רק בגרסה שמורידים מ־GitHub:</strong> בדיקת עדכון, עד פעמיים ביום, והורדת עדכון שאישרתם</td><td data-h="לאן">GitHub</td><td data-h="מה נשלח">בקשה למספר הגרסה האחרונה או לקובץ</td></tr>
+</tbody></table>
+<p>הבקשות עוברות בחיבור מוצפן (HTTPS) ולא כוללות מה שהקלדתם, מילים שנלמדו או מזהה משתמש. כמו בכל חיבור לאינטרנט, השרת שאליו פונים רואה את <strong>כתובת ה־IP</strong> ופרטים טכניים של החיבור. השרתים האלה לא שלנו, וחלות עליהם המדיניות של <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a> ושל <a href="https://huggingface.co/privacy">Hugging Face</a>. את בדיקת העדכונים האוטומטית אפשר לכבות בהגדרות. בגרסת Google Play היא לא קיימת, והעדכונים מגיעים מהחנות.</p>
+<h3>גיבוי והעברה של אנדרואיד</h3>
+<p>אם גיבוי אנדרואיד מופעל בטלפון, <strong>ההגדרות שלכם, האימוג'י האחרונים ורשימות המילים של שפות שהורדתם</strong> עשויים להישמר בגיבוי שבחשבון Google שלכם. לתוך גיבוי הענן <strong>לא</strong> נכנסים: מילים שנלמדו, צירופי מילים, קיצורים, לוח ההעתקה, תמונת הרקע ודוחות קריסה.</p>
+<p>בהעברה ישירה לטלפון חדש עוברים גם המילים שנלמדו, הקיצורים ותמונת הרקע. לוח ההעתקה, צירופי המילים ודוחות הקריסה לא עוברים. את הגיבוי מנהלים בהגדרות הטלפון.</p>
+<h3>מה שאתם בוחרים לשתף</h3>
+<ul>
+<li><strong>קובץ גיבוי:</strong> כולל הגדרות, קיצורים ומילים שנלמדו. הוא מוצפן (AES-256) בסיסמה שאתם בוחרים ונשמר במקום שאתם בוחרים. אנחנו לא מקבלים אותו ולא יכולים לשחזר סיסמה שנשכחה.</li>
+<li><strong>דוח קריסה:</strong> מוצג לכם במלואו, ונשלח רק אם תלחצו על שיתוף ותבחרו למי.</li>
+</ul>
+<p>מעבר לזה, הטקסט שאתם מקלידים או מדביקים מגיע כמובן לאפליקציה שבה אתם כותבים, ושם חלה המדיניות שלה.</p>
+<h2>4. הרשאות</h2>
+<table><thead><tr><th>הרשאה</th><th>לשם מה</th><th>בלעדיה</th></tr></thead><tbody>
+<tr><td data-h="הרשאה"><strong>מיקרופון</strong></td><td data-h="לשם מה">הכתבה, רק אחרי לחיצה על המיקרופון</td><td data-h="בלעדיה">אין הכתבה</td></tr>
+<tr><td data-h="הרשאה"><strong>אנשי קשר</strong></td><td data-h="לשם מה">קריאת שמות בלבד, בלי מספרים או כתובות, כדי להציע אותם</td><td data-h="בלעדיה">אין הצעת שמות</td></tr>
+<tr><td data-h="הרשאה"><strong>גישה להתראות</strong></td><td data-h="לשם מה">חיפוש קוד אימות. המקלדת בודקת את הכותרת והטקסט של <strong>כל התראה חדשה, מכל אפליקציה, גם כשהמקלדת סגורה</strong>, שומרת בזיכרון רק את הקוד, ולא שומרת את ההתראה</td><td data-h="בלעדיה">אין קודים מהתראות</td></tr>
+<tr><td data-h="הרשאה"><strong>קריאת SMS</strong> (רק בגרסה שמורידים מ־GitHub)</td><td data-h="לשם מה">חיפוש קוד בהודעות משתי הדקות האחרונות, רק כשהמקלדת פתוחה</td><td data-h="בלעדיה">אין קריאה ישירה מ־SMS</td></tr>
+<tr><td data-h="הרשאה"><strong>התראות והתקנת אפליקציות</strong> (רק בגרסה שמורידים מ־GitHub)</td><td data-h="לשם מה">הודעה על גרסה חדשה והתקנתה, באישורכם</td><td data-h="בלעדיה">מעדכנים ידנית</td></tr>
+<tr><td data-h="הרשאה"><strong>אינטרנט ורטט</strong></td><td data-h="לשם מה">ההורדות שבסעיף 3, ורטט בהקשה</td><td data-h="בלעדיה">אנדרואיד מאשר אותן בהתקנה, בלי לשאול</td></tr>
+</tbody></table>
+<p><strong>קוד מהודעת SMS אחת:</strong> בשדה שיכול להתאים לקוד, המקלדת מבקשת משירותי Google Play להמתין עד 5 דקות ל־SMS עם קוד. אם הגיע אחד, תראו כפתור. רק אם תלחצו ותאשרו במסך של Google, המקלדת תקרא את ההודעה הזו בלבד ותשמור ממנה רק את הקוד. כיבוי "הצעת קודי אימות" מפסיק את זה.</p>
+<p><strong>מנהלי סיסמאות:</strong> ההצעות של מנהל הסיסמאות (כמו Bitwarden) מוצגות מעל המקלדת, אבל המקלדת לא רואה את שם המשתמש או הסיסמה. הם עוברים ישירות ממנו לאפליקציה.</p>
+<h2>5. מה אנחנו כן מקבלים</h2>
+<p>האפליקציה לא שולחת לנו מידע. יש מידע מועט שמגיע אלינו בדרכים אחרות:</p>
+<ul>
+<li><strong>Google Play</strong> מציגה לנו נתונים מצטברים, כמו מספר ההתקנות, דגמי טלפון ומדינות, ודוחות תקלה ממשתמשים שבחרו לשתף נתוני שימוש ואבחון עם Google. היא מציגה גם ביקורות שכתבתם, עם השם הציבורי שלכם.</li>
+<li><strong>GitHub</strong> מציגה לנו את מספר ההורדות. דף המדיניות הזה מתארח ב־GitHub, שרואה את כתובת ה־IP של מי שנכנס אליו.</li>
+<li><strong>אם תכתבו לנו,</strong> נקבל את כתובת המייל ומה שכתבתם. נשתמש בזה רק כדי לענות ולטפל בפנייה, ונמחק לפי בקשתכם.</li>
+<li><strong>בודקים:</strong> אם הצטרפתם לבדיקה הסגורה, כתובת המייל שמסרתם שמורה ברשימת הבודקים ב־Google Play, רק לצורך הבדיקה. תסירו אותה בכל עת בבקשה אלינו.</li>
+</ul>
+<p>אנחנו לא מעבירים את המידע הזה לאחרים, אלא אם החוק מחייב אותנו. ספקי השירות שלמעלה עשויים לעבד מידע מחוץ לישראל.</p>
+<h2>6. איך מוחקים מידע</h2>
+<ul>
+<li><strong>מילה:</strong> הגדרות ← מילון אישי.</li>
+<li><strong>קיצור:</strong> הגדרות ← קיצורי טקסט.</li>
+<li><strong>לוח ההעתקה:</strong> ✕ על פריט, "נקה", או כיבוי ההיסטוריה.</li>
+<li><strong>הכול בבת אחת, כולל צירופי מילים:</strong> הגדרות הטלפון ← אפליקציות ← BetterBoard ← אחסון ← ניקוי נתונים. גם הסרת האפליקציה מוחקת הכול מהטלפון.</li>
+<li><strong>גיבוי הענן של אנדרואיד:</strong> דרך חשבון Google שלכם. קובצי גיבוי ששמרתם בעצמכם נשארים עד שתמחקו אותם.</li>
+<li><strong>הרשאות:</strong> אפשר לבטל בכל עת בהגדרות הטלפון.</li>
+</ul>
+<h2>7. אבטחה</h2>
+<p>המידע נשמר באזור שאנדרואיד מבודד לכל אפליקציה, קודי אימות והעתקות שזוהו כרגישות נשמרים בזיכרון בלבד, וכל ההורדות מוצפנות. מודל ההכתבה נבדק מול חתימה ידועה לפני השימוש. עם זאת, אין אבטחה מושלמת: מי שיש לו גישה לטלפון פתוח יכול לראות את המילון ואת לוח ההעתקה. מומלץ להשתמש בנעילת מסך.</p>
+<h2>8. הזכויות שלכם</h2>
+<p>אין חובה חוקית למסור לנו מידע, והכול תלוי ברצונכם. אם לא תמסרו מידע או לא תאשרו הרשאה, רק הפיצ'ר שתלוי בה לא יפעל.</p>
+<p>לפי חוק הגנת הפרטיות בישראל, ולפי ה־GDPR אם הוא חל עליכם, אתם יכולים לבקש לעיין במידע שיש לנו עליכם, לתקן אותו או למחוק אותו, וכן לחזור בכם מהסכמה. כתבו לנו ל־<a href="mailto:dolevsolutions@proton.me">dolevsolutions@proton.me</a> ונענה תוך 30 יום. מה ששמור רק בטלפון שלכם לא נמצא אצלנו, ולכן רק אתם יכולים לראות ולמחוק אותו.</p>
+<p>ככל שה־GDPR חל, אנחנו משתמשים בפרטי פנייה כדי לענות לכם (אינטרס לגיטימי), וברשימת הבודקים על סמך הסכמתכם. איננו מקבלים החלטות אוטומטיות על אנשים ולא בונים פרופילים. אפשר גם להתלונן ברשות להגנת הפרטיות בישראל, או ברשות להגנת מידע במדינה שלכם.</p>
+<h2>9. ילדים</h2>
+<p>האפליקציה לא מיועדת לילדים מתחת לגיל 13, ואיננו אוספים ביודעין מידע מילדים. אם ילד פנה אלינו ומסר פרטים, כתבו לנו ונמחק אותם.</p>
+<h2>10. שינויים במדיניות</h2>
+<p>גרסה מעודכנת תפורסם בעמוד הזה עם תאריך חדש. אם נשנה באופן מהותי את המידע שיוצא מהטלפון או את השימוש בו, נודיע על כך גם בתוך האפליקציה.</p>
+<h2>11. יצירת קשר</h2>
+<p>האחראי על המידע: <strong>דולב פתרונות מחשוב</strong>, מפתח BetterBoard. לכל שאלה, בקשה או תלונה בנושא פרטיות: <a href="mailto:dolevsolutions@proton.me">dolevsolutions@proton.me</a></p>
 </section>
 <section id="en" dir="ltr" lang="en">
 <h1>Privacy Policy – BetterBoard</h1>
-<p>Updated: December 23, 2026</p>
-<p>BetterBoard is an Android keyboard developed by Dolev Computing Solutions (דולב פתרונות מחשוב). A keyboard sees everything you type, so our principle is simple: <strong>what you type stays on your phone.</strong> We have no servers and no user accounts, and we do not collect, store or receive any information about you.</p>
-<h2>Stored on your phone only</h2>
+<p>Updated: December 24, 2026 · Describes version 0.19 and later</p>
+<p>BetterBoard is an Android keyboard developed by <strong>Dolev Computing Solutions (דולב פתרונות מחשוב)</strong> ("we"). A keyboard sees what you type in it, so we want to explain exactly what happens to your information: what is kept, where, for how long, and what leaves the phone.</p>
+<h2>In short</h2>
 <ul>
-<li><strong>Learned words</strong>, text shortcuts and your settings, in the app's private storage. They are deleted when the app is uninstalled.</li>
-<li><strong>The keyboard's clipboard.</strong> Ordinary items are deleted after an hour. Copied codes, card numbers, ID numbers and passwords are hidden and deleted after 2 minutes.</li>
-<li><strong>Verification codes</strong> (from SMS or notifications): only the code itself, in memory only, deleted after 5 minutes or once used. The message text is not kept.</li>
-<li><strong>A crash report</strong>, if the app crashed. It stays on the phone and is shared only if you choose to share it yourself.</li>
-<li><strong>Backup</strong>: a file encrypted with a password you choose, saved only where you choose.</li>
+<li><strong>What you type is not sent to us.</strong> We run no servers for the app, there is no user account, and we have no access to what is stored on your phone.</li>
+<li><strong>No ads, no tracking or analytics tools, and we do not sell information.</strong></li>
+<li><strong>In some cases information does leave the phone,</strong> and all of them are listed here: voice typing through the speech service, file downloads, Android's cloud backup, and what you choose to share yourself.</li>
+<li><strong>Every permission you are asked for is optional.</strong> You can type without granting any of them.</li>
 </ul>
-<p>In password fields, in private mode and on the lock screen, the keyboard learns and stores nothing.</p>
-<h2>Permissions and why they are needed</h2>
+<h2>1. What is stored on your phone</h2>
+<p>This information is kept in the app's private storage, which other apps cannot read.</p>
+<table><thead><tr><th>What</th><th>Why</th><th>Until when</th></tr></thead><tbody>
+<tr><td data-h="What"><strong>Words you typed</strong> and how many times, including names. Up to about 8,000 words per language</td><td data-h="Why">Suggestions and autocorrect</td><td data-h="Until when">Until you delete them</td></tr>
+<tr><td data-h="What"><strong>Word pairs</strong>: which word you wrote after which</td><td data-h="Why">Suggesting the next word</td><td data-h="Until when">Until you clear the app's data</td></tr>
+<tr><td data-h="What"><strong>Text shortcuts</strong> you created</td><td data-h="Why">Replacing a shortcut with its full text</td><td data-h="Until when">Until you delete them</td></tr>
+<tr><td data-h="What"><strong>Settings</strong>, recent emoji and chosen skin tones, and the time you accepted this policy</td><td data-h="Why">So the keyboard works the way you chose</td><td data-h="Until when">Until you clear the app's data</td></tr>
+<tr><td data-h="What"><strong>Clipboard history</strong> (details below)</td><td data-h="Why">Pasting things you copied</td><td data-h="Until when">One hour. An item you pin stays until you remove it</td></tr>
+<tr><td data-h="What"><strong>Background picture</strong>, if you chose one. A reduced copy is kept</td><td data-h="Why">The keyboard's look</td><td data-h="Until when">Until you remove it</td></tr>
+<tr><td data-h="What"><strong>A verification code</strong> that was found, and the app it came from</td><td data-h="Why">Offering the code</td><td data-h="Until when">In memory only: 5 minutes, or until used</td></tr>
+<tr><td data-h="What"><strong>Names from your contacts</strong>, if you turned this on</td><td data-h="Why">Suggesting names</td><td data-h="Until when">In memory only, while the option is on and the keyboard is running</td></tr>
+<tr><td data-h="What"><strong>A crash report</strong>, if the app crashed</td><td data-h="Why">Finding the fault</td><td data-h="Until when">Until you delete it. New reports push out old ones</td></tr>
+</tbody></table>
+<p><strong>The text in the field you are typing in:</strong> to correct and suggest words, the keyboard reads the text near the cursor. This happens on the phone. The full text is not stored or sent, but words and word pairs from it are learned as described in the table. The dictionary may therefore include names and other personal details you typed.</p>
+<p><strong>Clipboard:</strong> while BetterBoard is the active keyboard and history is on, it keeps text you copy in any app. It does not keep pictures or files, or text the app marked as sensitive. Text that looks like a password, code, card number, Israeli ID number or bank account is hidden, kept in memory only and deleted after 2 minutes. <strong>This detection is automatic and can miss things,</strong> so sensitive text it does not recognise is kept like any other item. Up to 25 recent and 30 pinned items are kept. If the keyboard is not running when the hour ends, the item is deleted the next time the keyboard or the app opens. You can turn history off in the settings, which also deletes it, including pinned items.</p>
+<p><strong>A crash report</strong> contains the app version, Android version, phone maker and model, the time of the crash and the place in the code. It does not contain what you typed.</p>
+<h2>2. When the keyboard stores nothing you type</h2>
 <ul>
-<li><strong>Microphone</strong>: for voice typing, only when you tap the microphone button.</li>
-<li><strong>Contacts</strong> (optional): to suggest names while typing. Names are read on the phone and sent nowhere, except as described under "Voice typing" below.</li>
-<li><strong>Notification access</strong> (optional): to find a verification code in a notification that arrived and offer it.</li>
-<li><strong>Reading one SMS message</strong>: when an SMS with a code arrives while the keyboard is open, you can tap a button. The system (Google Play services) asks whether to let the keyboard read that one message, and the code is offered only after you agree.</li>
+<li><strong>In password fields, on the lock screen, and in fields where the app asked keyboards not to learn</strong> (such as incognito browsing): no words, word pairs, recent emoji or copies are kept.</li>
+<li><strong>In private mode</strong> that you turn on yourself (the 🕶 button): the same, in every app.</li>
+<li>In password fields the keyboard is also blocked from screenshots, and on the lock screen your words, clipboard and codes are not shown.</li>
 </ul>
-<h2>Voice typing</h2>
-<p>Voice typing uses the phone's speech recognition service (usually Google's). Your voice goes to that service under its own terms and privacy policy; we never receive or store it. If you turn on "Better recognition of names in dictation" (off by default), the keyboard also gives the recognition service names from your contacts and words it has learned, so it recognizes them correctly. This option does not work in private mode.</p>
-<p><strong>Offline dictation only</strong> (off by default): when you turn it on, speech is transcribed on the phone itself and your voice never leaves the phone. For Hebrew this uses a speech model by ivrit.ai, downloaded from the settings only if you choose to. For other languages it uses the phone's built-in speech recognizer in offline mode. If on-phone transcription isn't available for a language, dictation does not go online instead; a message says the language isn't available.</p>
-<h2>Internet connection</h2>
-<p>The keyboard connects to the internet only to download word lists for the languages you choose (from GitHub, the FrequencyWords project), and the Hebrew speech model for offline dictation if you choose to download it (from Hugging Face, the ivrit.ai project). Nothing about you is sent in these downloads.</p>
-<h2>Children</h2>
-<p>The app is not directed at children under 13 and collects no information from anyone.</p>
-<h2>Changes and contact</h2>
-<p>If this policy changes, the updated version will be published on this page. Questions: <a href="mailto:dolevsolutions@proton.me">dolevsolutions@proton.me</a>.</p>
+<p>Recognising a password field depends on what the app reports. If an app does not mark a sensitive field, we recommend turning on private mode.</p>
+<h2>3. What leaves the phone, and who receives it</h2>
+<h3>Voice typing through the speech service</h3>
+<p>When you tap the microphone, your voice goes to the phone's speech recognition service: Google's if it is installed, otherwise the phone's default service (for example the manufacturer's). The service may process your voice on its servers and keep it, according to its own policy and your account settings. <strong>We do not receive or store the recording.</strong> Before you tap, the keyboard only connects to the service so it can start quickly; it does not record. See <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
+<p><strong>Better recognition of names</strong> (off unless you turn it on): on Android 13 and later, the keyboard gives the speech service up to 150 learned words and names from your contacts, so it recognises them correctly. This does not happen in private mode.</p>
+<p><strong>Offline dictation only</strong> (off unless you turn it on): speech is transcribed on the phone and your voice does not leave it. If the language is not available, dictation does not go online instead.</p>
+<h3>Downloads and updates</h3>
+<table><thead><tr><th>When</th><th>Where to</th><th>What is sent</th></tr></thead><tbody>
+<tr><td data-h="When">You add a language, or restore a backup with a new one</td><td data-h="Where to">GitHub (a word list)</td><td data-h="What is sent">A request for that language's file</td></tr>
+<tr><td data-h="When">You choose to download offline Hebrew dictation</td><td data-h="Where to">Hugging Face (a model by ivrit.ai)</td><td data-h="What is sent">A request for the model files</td></tr>
+<tr><td data-h="When">You dictate offline in another language and its pack is missing</td><td data-h="Where to">The phone's speech service</td><td data-h="What is sent">A request to download the language</td></tr>
+<tr><td data-h="When"><strong>Only in the version downloaded from GitHub:</strong> checking for an update, up to twice a day, and downloading an update you approved</td><td data-h="Where to">GitHub</td><td data-h="What is sent">A request for the latest version number or file</td></tr>
+</tbody></table>
+<p>These requests use an encrypted connection (HTTPS) and do not include what you typed, learned words or a user identifier. As with any internet connection, the server sees your <strong>IP address</strong> and technical details of the connection. These servers are not ours and follow the policies of <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a> and <a href="https://huggingface.co/privacy">Hugging Face</a>. You can turn automatic update checks off in the settings. The Google Play version has no such check; its updates come from the store.</p>
+<h3>Android backup and transfer</h3>
+<p>If Android backup is on, <strong>your settings, recent emoji and the word lists of languages you downloaded</strong> may be saved in the backup in your Google account. The cloud backup does <strong>not</strong> include learned words, word pairs, shortcuts, the clipboard, the background picture or crash reports.</p>
+<p>A direct transfer to a new phone also carries learned words, shortcuts and the background picture. The clipboard, word pairs and crash reports are not transferred. You manage backup in the phone's settings.</p>
+<h3>What you choose to share</h3>
+<ul>
+<li><strong>Backup file:</strong> holds settings, shortcuts and learned words. It is encrypted (AES-256) with a password you choose and saved where you choose. We do not receive it and cannot recover a forgotten password.</li>
+<li><strong>Crash report:</strong> shown to you in full, and sent only if you tap share and choose who receives it.</li>
+</ul>
+<p>Beyond this, the text you type or paste naturally reaches the app you are writing in, where that app's policy applies.</p>
+<h2>4. Permissions</h2>
+<table><thead><tr><th>Permission</th><th>Why</th><th>Without it</th></tr></thead><tbody>
+<tr><td data-h="Permission"><strong>Microphone</strong></td><td data-h="Why">Voice typing, only after you tap the microphone</td><td data-h="Without it">No voice typing</td></tr>
+<tr><td data-h="Permission"><strong>Contacts</strong></td><td data-h="Why">Reading names only, not numbers or addresses, to suggest them</td><td data-h="Without it">No name suggestions</td></tr>
+<tr><td data-h="Permission"><strong>Notification access</strong></td><td data-h="Why">Looking for a verification code. The keyboard checks the title and text of <strong>every new notification, from any app, even while the keyboard is closed</strong>, keeps only the code, in memory, and does not store the notification</td><td data-h="Without it">No codes from notifications</td></tr>
+<tr><td data-h="Permission"><strong>Reading SMS</strong> (only in the version downloaded from GitHub)</td><td data-h="Why">Looking for a code in messages from the last two minutes, only while the keyboard is open</td><td data-h="Without it">No direct reading from SMS</td></tr>
+<tr><td data-h="Permission"><strong>Notifications and installing apps</strong> (only in the version downloaded from GitHub)</td><td data-h="Why">Telling you about a new version and installing it, with your approval</td><td data-h="Without it">You update manually</td></tr>
+<tr><td data-h="Permission"><strong>Internet and vibration</strong></td><td data-h="Why">The downloads in section 3, and vibration on key press</td><td data-h="Without it">Android grants these at install, without asking</td></tr>
+</tbody></table>
+<p><strong>A code from a single SMS:</strong> in a field that could take a code, the keyboard asks Google Play services to wait up to 5 minutes for an SMS with a code. If one arrives, you see a button. Only if you tap it and agree on Google's screen does the keyboard read that one message, and it keeps only the code. Turning off "Suggest verification codes" stops this.</p>
+<p><strong>Password managers:</strong> suggestions from your password manager (such as Bitwarden) are shown above the keyboard, but the keyboard does not see the username or password. They go directly from the password manager to the app.</p>
+<h2>5. What we do receive</h2>
+<p>The app sends us nothing. A little information reaches us in other ways:</p>
+<ul>
+<li><strong>Google Play</strong> shows us aggregated figures, such as the number of installs, phone models and countries, and fault reports from users who chose to share usage and diagnostics data with Google. It also shows reviews you write, with your public name.</li>
+<li><strong>GitHub</strong> shows us the number of downloads. This policy page is hosted on GitHub, which sees the IP address of its visitors.</li>
+<li><strong>If you write to us,</strong> we receive your email address and what you wrote. We use it only to answer and handle your request, and delete it if you ask.</li>
+<li><strong>Testers:</strong> if you joined the closed test, the email address you gave is kept in the tester list on Google Play, only for the test. We will remove it at any time if you ask.</li>
+</ul>
+<p>We do not pass this information to others unless the law requires it. The service providers above may process information outside Israel.</p>
+<h2>6. How to delete information</h2>
+<ul>
+<li><strong>A word:</strong> Settings → Personal dictionary.</li>
+<li><strong>A shortcut:</strong> Settings → Text shortcuts.</li>
+<li><strong>Clipboard:</strong> ✕ on an item, "Clear", or turning history off.</li>
+<li><strong>Everything at once, including word pairs:</strong> phone settings → Apps → BetterBoard → Storage → Clear data. Uninstalling the app also deletes everything from the phone.</li>
+<li><strong>Android's cloud backup:</strong> through your Google account. Backup files you saved yourself stay until you delete them.</li>
+<li><strong>Permissions:</strong> can be withdrawn at any time in the phone's settings.</li>
+</ul>
+<h2>7. Security</h2>
+<p>Information is kept in the area Android isolates for each app, verification codes and copies recognised as sensitive are kept in memory only, and all downloads are encrypted. The dictation model is checked against a known fingerprint before use. Still, no security is perfect: anyone with access to your unlocked phone can see the dictionary and clipboard. We recommend using a screen lock.</p>
+<h2>8. Your rights</h2>
+<p>You have no legal duty to give us information; it is entirely up to you. If you do not provide information or grant a permission, only the feature that depends on it will not work.</p>
+<p>Under Israel's Protection of Privacy Law, and under the GDPR where it applies to you, you can ask to see the information we hold about you, correct it or delete it, and you can withdraw consent. Write to <a href="mailto:dolevsolutions@proton.me">dolevsolutions@proton.me</a> and we will answer within 30 days. What is stored only on your phone is not in our hands, so only you can see and delete it.</p>
+<p>Where the GDPR applies, we use contact details to answer you (legitimate interest) and the tester list on the basis of your consent. We make no automated decisions about people and build no profiles. You can also complain to Israel's Privacy Protection Authority or to the data protection authority in your country.</p>
+<h2>9. Children</h2>
+<p>The app is not directed at children under 13, and we do not knowingly collect information from children. If a child contacted us and gave details, write to us and we will delete them.</p>
+<h2>10. Changes to this policy</h2>
+<p>An updated version will be published on this page with a new date. If we make a material change to what leaves the phone or how it is used, we will also say so inside the app.</p>
+<h2>11. Contact</h2>
+<p>Responsible for the information: <strong>Dolev Computing Solutions (דולב פתרונות מחשוב)</strong>, developer of BetterBoard. For any privacy question, request or complaint: <a href="mailto:dolevsolutions@proton.me">dolevsolutions@proton.me</a></p>
 </section>
 </main>
 </body>
